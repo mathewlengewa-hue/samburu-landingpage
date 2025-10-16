@@ -1,0 +1,187 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #4c9662;
+    color: #333;
+}
+
+/* Header Section */
+header {
+    background-color: #1b1818; /* Samburu Red */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+header .logo img {
+    width: 100px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('/images/samburu-background.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.hero .hero-buttons a {
+    background-color: #2980B9; /* Blue */
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.hero .hero-buttons a:hover {
+    background-color: #1A5276;
+}
+
+/* Leadership Section */
+#leadership {
+    padding: 50px;
+    background-color: #fff;
+    text-align: center;
+}
+
+#leadership h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.leadership-profiles {
+    display: flex;
+    justify-content: space-around;
+}
+
+.profile {
+    width: 45%;
+    padding: 20px;
+    background-color: #f1f1f1;
+    border-radius: 8px;
+}
+
+.profile img {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.profile h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+/* County Services Section */
+#services {
+    padding: 50px;
+    background-color: #E9E9E9;
+    text-align: center;
+}
+
+#services h2 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+.services-cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    width: 22%;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.service-card h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+/* Projects Section */
+#projects {
+    padding: 50px;
+    background-color: #fff;
+    text-align: center;
+}
+
+#projects h2 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+.projects {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.project {
+    width: 30%;
+    padding: 20px;
+    background-color: #f3eeee;
+    border-radius: 8px;
+}
+
+.project h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+/* Footer Section */
+footer {
+    background-color: #E74C3C;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer .social-media a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+footer .social-media a:hover {
+    color: #3498DB; /* Blue */
+}
